@@ -174,11 +174,11 @@ The project emphasizes **data analysis, visualization, and feature importance in
 
 | Attendance vs Final Grade | Distribution of Grades |
 |--------------------------|-----------------------|
-| <img src="assets/attendance_vs_grade.png" width="400"/> | <img src="assets/grade_distribution.png" width="400"/> |
+| <img src="assets/Attendance vs Final Grade.png" width="400"/> | <img src="assets/Distribution of Final Grades.png" width="400"/> |
 
 | Feature Importance | Study Hours Impact |
 |-------------------|-------------------|
-| <img src="assets/feature_importance.png" width="400"/> | <img src="assets/study_hours_impact.png" width="400"/> |
+| <img src="assets/Feature Importance in Predicting Student Performance.png" width="400"/> | <img src="assets/Impact of Study Hours on Final Grade.png" width="400"/> |
 
 </div>
 
